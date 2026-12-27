@@ -3,7 +3,9 @@
 
 I architect enterprise AI solutions that connect business processes, enterprise data, and intelligent workflows to deliver measurable business outcomes.
 
-With **17+ years of experience** across enterprise platforms, solution architecture, business systems, and partner ecosystems—including **7+ years supporting Google's Android Partner Ecosystem**—I specialize in translating complex business requirements into scalable, governed technology solutions.
+With 17+ years of experience across enterprise platforms, solution architecture, business systems, and partner ecosystems, including 7+ years supporting Google's Android Partner Ecosystem, I specialize in translating complex business requirements into scalable, governed technology solutions.
+
+My current focus is on building and evaluating enterprise AI workflows, agentic systems, ontology-driven architectures, responsible AI solutions, and AI cost optimization.
 
 My current focus is on building and evaluating enterprise AI workflows, agentic systems, ontology-driven architectures, and responsible AI solutions.
 

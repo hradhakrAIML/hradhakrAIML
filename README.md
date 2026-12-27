@@ -1,5 +1,5 @@
 # Hari Radhakrishnan
-### Enterprise AI Solutions Architect | Agentic AI | AI Evaluation & Governance | Enterprise Ontology | AI Cost Intelligence
+### Enterprise AI Solutions Architect | Agentic AI | AI Evaluation & Governance | AI Cost Intelligence
 
 I architect enterprise AI solutions that connect business processes, enterprise data, and intelligent workflows to deliver measurable business outcomes.
 
